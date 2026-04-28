@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>PAN Card Portal - Home</title>
+
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    font-family: Arial;
+    box-sizing: border-box;
+  }
+
+  body {
+    background: #f4f6f9;
+  }
+
+  /* NAVBAR */
+  .navbar {
+    background: linear-gradient(90deg, #0d47a1, #1565c0);
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+  }
+
+  .navbar h1 {
+    font-size: 22px;
+  }
+
+  .navbar a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-size: 15px;
+  }
+
+  .navbar a:hover {
+    text-decoration: underline;
+  }
+
+  /* HERO SECTION */
+  .hero {
+    height: 320px;
+    background: url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f') center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+  }
+
+  .hero h2 {
+    font-size: 42px;
+    background: rgba(0,0,0,0.5);
+    padding: 15px 25px;
+    border-radius: 10px;
+  }
+
+  /* CARDS */
+  .cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 30px;
+  }
+
+  .card {
+    background: white;
+    width: 250px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: 0.3s;
+  }
+
+  .card:hover {
+    transform: scale(1.05);
+  }
+
+  .card h3 {
+    color: #0d47a1;
+    margin-bottom: 10px;
+  }
+
+  .card p {
+    font-size: 14px;
+    color: #555;
+  }
+
+  .card button {
+    margin-top: 10px;
+    padding: 10px;
+    width: 100%;
+    background: #0d47a1;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+  }
+
+  .card button:hover {
+    background: #1565c0;
+  }
+
+  /* FOOTER */
+  .footer {
+    text-align: center;
+    padding: 15px;
+    background: #0d47a1;
+    color: white;
+    margin-top: 20px;
+  }
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+  <h1>🇮🇳 PAN Card Portal</h1>
+  <div>
+    <a href="index.html">Home</a>
+    <a href="pan-card.html">Apply</a>
+    <a href="#">Status</a>
+    <a href="#">Help</a>
+  </div>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+  <h2>Welcome to PAN Card Online Portal</h2>
+</div>
+
+<!-- CARDS -->
+<div class="cards">
+
+  <div class="card">
+    <h3>📝 Apply PAN</h3>
+    <p>Apply for a new PAN card online easily.</p>
+    <button onclick="location.href='pan-card.html'">Apply Now</button>
+  </div>
+
+  <div class="card">
+    <h3>🔍 Track Status</h3>
+    <p>Check your PAN application status anytime.</p>
+    <button>Check Status</button>
+  </div>
+
+  <div class="card">
+    <h3>❓ Help Center</h3>
+    <p>Get support for PAN related queries.</p>
+    <button>Get Help</button>
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+  © 2026 PAN Card Portal | Demo Website
+</div>
+
+</body>
+</html>
